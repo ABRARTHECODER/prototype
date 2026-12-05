@@ -5,7 +5,7 @@ export function isMockMode() {
 }
 
 export function getApiBaseUrl() {
-  const configured = import.meta.env.VITE_API_URL;
+  const configured = import.meta.env.VITE_API_BASE_URL;
   const base = configured && configured.trim() ? configured.trim() : DEFAULT_API_URL;
   return base.replace(/\/+$/, '');
 }
